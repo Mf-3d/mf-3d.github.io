@@ -33,7 +33,7 @@ const MainVisual = (): JSX.Element => {
           </div>
           <div className="text-center p-9">
             <img className="profile-icon m-auto mb-3 w-auto" src="/images/profile/icon.png" alt="Profile icon" width={150} height={150}/>
-            <h2 className="text-center !m-0">Hello, mf7cli!</h2>
+            <h2 className="text-center m-0!">Hello, mf7cli!</h2>
               
             <ul className="nav-social">
               <li>
@@ -61,7 +61,7 @@ const MainVisual = (): JSX.Element => {
           </div>
         </div>
       </div> */}
-      <div className="text-center text-xl !text-neutral-50">
+      <div className="text-center text-xl text-neutral-50!">
         <h1>👋 Hello, mf7cli!</h1>
         <div className="m-4">
           <ul className="nav-social">
@@ -89,7 +89,7 @@ const MainVisual = (): JSX.Element => {
           </ul>
         </div>
       </div>
-      <p className="text-center text-xs !text-neutral-50 opacity-50">
+      <p className="text-center text-xs text-neutral-50! opacity-50">
         <a href="https://unsplash.com/ja/%E5%86%99%E7%9C%9F/%E7%99%BD%E3%81%84%E7%A0%82%E6%B5%9C-3V8gdLbwDOI?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>の<a href="https://unsplash.com/ja/@ameenfahmy?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">ameenfahmy</a>が撮影した写真
       </p>
     </div>

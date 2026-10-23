@@ -13,8 +13,8 @@ const Header = (): JSX.Element => {
       <h1 className="header__logo"><Logo /></h1>
       <nav className="nav">
         <ul className="header__menu__group">
-          <li className="header__menu__item !relative top-0.5"><Tooltip tooltipText="ホーム"><Link href="/"><LuHouse /></Link></Tooltip></li>
-          <li className="header__menu__item !relative top-0.5"><ThemeSwitch /></li>
+          <li className="header__menu__item relative! top-0.5"><Tooltip tooltipText="ホーム"><Link href="/"><LuHouse /></Link></Tooltip></li>
+          <li className="header__menu__item relative! top-0.5"><ThemeSwitch /></li>
         </ul>
       </nav>
     </header>
