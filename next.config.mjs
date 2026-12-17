@@ -40,6 +40,7 @@ const nextConfig = {
         }
       ];
   },
+  allowedDevOrigins: ['100.71.48.70','192.168.11.8']
 };
 
 export default nextConfig;
