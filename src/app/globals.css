@@ -274,3 +274,26 @@ main>h1 {
 .markdown li {
   @apply list-decimal;
 }
+
+.cardboard-box {
+  display: flex;
+  align-items: flex-end;
+  flex-shrink: 0;
+  height: 120px;
+}
+
+.cardboard-box img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-height: 128px;
+  max-width: none;
+}
+
+.rfm-marquee {
+  align-items: flex-end !important;
+}
+
+.rfm-initial-child-container {
+  align-items: flex-end !important;
+}

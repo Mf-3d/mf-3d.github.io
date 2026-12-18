@@ -24,6 +24,10 @@
     ]
   },
   {
+    "type": "cardboard",
+    "size": "small"
+  },
+  {
     "title": "mf7cli-BBS",
     "image": "/images/projects/icon-mf7cli-bbs.png",
     "description": "掲示板",
@@ -90,6 +94,18 @@
     ]
   },
   {
+    "type": "robot",
+    "color": "blue"
+  },
+  {
+    "type": "robot",
+    "color": "orange"
+  },
+  {
+    "type": "robot",
+    "color": "green"
+  },
+  {
     "title": "mf7cli's Minecraft Server",
     "description": "mf7cliが運営するMinecraftサーバー",
     "image": "/images/projects/icon-minecraft-server.png",
@@ -108,6 +124,10 @@
         ]
       }
     ]
+  },
+  {
+    "type": "cardboard",
+    "size": "large"
   },
   {
     "title": "thonk-kun",
@@ -130,13 +150,17 @@
     ]
   },
   {
+    "type": "cardboard",
+    "size": "medium"
+  },
+  {
     "title": "Cliibot",
     "image": "/images/projects/icon-cliibot.png",
     "description": "Discordボット",
     "contents": [
       {
         "type": "md",
-        "text": "mf7cliが運営する非公開のDiscordサーバーで動作するチャットボットです。"
+        "text": "mf7cliが運営する非公開のDiscordサーバーで動作するDiscordボットです。"
       },
       {
         "type": "link",

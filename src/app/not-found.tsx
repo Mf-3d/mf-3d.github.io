@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import Maintenance from "@/components/icon/maintenance";
+import { Robot } from "@/components/decorations/Robot";
 
 export const metadata: Metadata = {
   title: "[404] Page not found | mf7cli's Website"
@@ -11,6 +12,11 @@ export default function Page() {
     <main>
       <div className="flex justify-center">
         <Maintenance />
+      </div>
+      <div className="flex justify-center">
+        <Robot color="blue" />
+        <Robot color="green" />
+        <Robot color="orange" />
       </div>
       <div className="flex justify-center">
         <h1>404</h1>

@@ -5,6 +5,30 @@ export type Card = {
   contents: CardContent[],
 };
 
+export type CardboardItem = {
+  type: "cardboard";
+  size: "small" | "medium" | "large";
+};
+
+export type RobotItem = {
+  type: "robot";
+  color: "blue" | "green" | "orange";
+};
+
+export type MarqueeItem = Card | CardboardItem | RobotItem;
+
+export function isCardboardItem(
+  item: MarqueeItem
+): item is CardboardItem {
+  return "type" in item && item.type === "cardboard";
+}
+
+export function isRobotItem(
+  item: MarqueeItem
+): item is RobotItem {
+  return "type" in item && item.type === "robot";
+}
+
 type MarkdownContent = {
   type: "md";
   text: string;
