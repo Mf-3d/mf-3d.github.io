@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'export',
+  output: "export",
   turbopack: {},
   webpack(config) {
     config.module.rules.push({
@@ -10,7 +10,7 @@ const nextConfig = {
       },
       use: [
         {
-          loader: '@svgr/webpack',
+          loader: "@svgr/webpack",
           options: {
             svgo: false, // 圧縮を無効にする設定
           },
@@ -33,14 +33,13 @@ const nextConfig = {
           },
         ]
       : [
-        {
-          source: "/maintenance",
-          destination: "/",
-          permanent: false,
-        }
-      ];
+          {
+            source: "/maintenance",
+            destination: "/",
+            permanent: false,
+          },
+        ];
   },
-  allowedDevOrigins: ['100.71.48.70','192.168.11.8']
 };
 
 export default nextConfig;
